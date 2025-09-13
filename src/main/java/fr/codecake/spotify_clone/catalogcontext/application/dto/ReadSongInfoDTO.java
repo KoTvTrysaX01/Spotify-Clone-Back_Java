@@ -1,14 +1,16 @@
 package fr.codecake.spotify_clone.catalogcontext.application.dto;
 
-import fr.codecake.spotify_clone.catalogcontext.application.vo.SongAuthorVo;
+import fr.codecake.spotify_clone.catalogcontext.application.vo.SongAuthorVO;
 import fr.codecake.spotify_clone.catalogcontext.application.vo.SongTitleVO;
 import jakarta.validation.constraints.NotNull;
 
 import java.util.UUID;
 
 public class ReadSongInfoDTO {
+
     private SongTitleVO title;
-    private SongAuthorVo author;
+
+    private SongAuthorVO author;
 
     @NotNull
     private byte[] cover;
@@ -30,11 +32,11 @@ public class ReadSongInfoDTO {
         this.title = title;
     }
 
-    public SongAuthorVo getAuthor() {
+    public SongAuthorVO getAuthor() {
         return author;
     }
 
-    public void setAuthor(SongAuthorVo author) {
+    public void setAuthor(SongAuthorVO author) {
         this.author = author;
     }
 

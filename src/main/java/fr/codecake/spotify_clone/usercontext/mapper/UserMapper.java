@@ -8,4 +8,5 @@ import org.mapstruct.Mapper;
 public interface UserMapper {
 
     ReadUserDTO readUserDTOToUser(User entity);
+
 }

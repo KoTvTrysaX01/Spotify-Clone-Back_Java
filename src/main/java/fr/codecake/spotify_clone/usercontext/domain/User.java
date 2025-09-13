@@ -1,12 +1,12 @@
 package fr.codecake.spotify_clone.usercontext.domain;
 
-
 import fr.codecake.spotify_clone.sharedkernel.domain.AbstractAuditingEntity;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "spotify_user")
 public class User extends AbstractAuditingEntity<Long> {
+
 
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "userSequenceGenerator")
@@ -44,20 +44,20 @@ public class User extends AbstractAuditingEntity<Long> {
         this.lastName = lastName;
     }
 
-    public String getEmail() {
-        return email;
-    }
-
-    public void setEmail(String email) {
-        this.email = email;
-    }
-
     public String getFirstName() {
         return firstName;
     }
 
     public void setFirstName(String firstName) {
         this.firstName = firstName;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     public Subscription getSubscription() {

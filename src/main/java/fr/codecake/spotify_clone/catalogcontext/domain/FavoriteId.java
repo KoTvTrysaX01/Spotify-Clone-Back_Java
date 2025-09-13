@@ -4,15 +4,16 @@ import java.io.Serializable;
 import java.util.Objects;
 import java.util.UUID;
 
-public class FavouriteId implements Serializable {
+public class FavoriteId implements Serializable {
 
     UUID songPublicId;
 
     String userEmail;
 
-    public FavouriteId(){}
+    public FavoriteId() {
+    }
 
-    public FavouriteId(UUID songPublicId, String userEmail){
+    public FavoriteId(UUID songPublicId, String userEmail) {
         this.songPublicId = songPublicId;
         this.userEmail = userEmail;
     }
@@ -37,7 +38,7 @@ public class FavouriteId implements Serializable {
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
-        FavouriteId that = (FavouriteId) o;
+        FavoriteId that = (FavoriteId) o;
         return Objects.equals(songPublicId, that.songPublicId) && Objects.equals(userEmail, that.userEmail);
     }
 

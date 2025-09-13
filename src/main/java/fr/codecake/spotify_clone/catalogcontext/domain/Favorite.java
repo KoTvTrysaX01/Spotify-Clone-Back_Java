@@ -5,10 +5,9 @@ import jakarta.persistence.*;
 import java.io.Serializable;
 import java.util.UUID;
 
-
 @Entity
 @Table(name = "favorite_song")
-@IdClass(FavouriteId.class)
+@IdClass(FavoriteId.class)
 public class Favorite implements Serializable {
 
     @Id
